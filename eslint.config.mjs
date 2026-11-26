@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Stray backup of the .next build output (generated files, not source).
+    ".next_back/**",
   ]),
 ]);
 
